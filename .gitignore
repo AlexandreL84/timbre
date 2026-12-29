@@ -42,3 +42,6 @@ testem.log
 .DS_Store
 Thumbs.db
 
+# Configuration Supabase (URL et clé) : jamais dans le dépôt.
+src/environments/
+
